@@ -1,1 +1,2 @@
-print("Olá, GitHub!")
+nome = input("Qual é o seu nome? ")
+print("Olá,", nome)
